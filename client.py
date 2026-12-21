@@ -1,8 +1,9 @@
 import socket
 from cryptography.fernet import Fernet
 
-# Use the same encryption key as the server
-key = b'QyCxrNDYMLmLzY8eLB3CuY9A-lDfVa-9V8sCviG4UZU='  
+# Read the key that vpn_server.py generates on startup (never commit it)
+with open("vpn_key.key", "rb") as key_file:
+    key = key_file.read()
 cipher = Fernet(key)
 
 # Create a client socket

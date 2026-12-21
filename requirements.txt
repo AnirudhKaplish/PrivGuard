@@ -1,2 +1,2 @@
-Flask
-cryptography
+Flask>=3.0
+cryptography>=43.0
